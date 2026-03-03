@@ -1,0 +1,19 @@
+.popover {
+    position: relative;
+}
+
+
+.content {
+    position: relative;
+    top: 0;
+    left: 0;
+    border: 1px solid blue;
+    width: 100px;
+    height: 100px;
+    color: black;
+}
+
+.hidden {
+    opacity: 0;
+     pointer-events: none;
+}
